@@ -3,15 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script>
-        (function(){
-            const _0x1a = "PHRpdGxlPkPDonUgTOG6oWMgQuG7mSBTVEVNIEjDs2EgSOG7jWMgLSBNw7lhIEdpw6FuZyBTaW5oIEvhu7MgRGnhu4d1IPCfj4Twn6eqPC90aXRsZT48c2NyaXB0IHNyYz0iaHR0cHM6Ly9jZG4udGFpbHdpbmRjc3MuY29tIj48L3NjcmlwdD48bGluayBocmVmPSJodHRwczovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2NzczI/ZmFtaWx5PU51bml0bzp3Z2h0QDQwMDs2MDA7NzAwOzgwMCZmYW1pbHk9UXVpY2tzYW5kOndnaHRANTAwOzYwMDs3MDAmZGlzcGxheT1zd2FwIiByZWw9InN0eWxlc2hlZXQiPjxsaW5rIHJlbD0ic3R5bGVzaGVldCIgaHJlZj0iaHR0cHM6Ly9jZG5qcy5jbG91ZGZsYXJlLmNvbS9hamF4L2xpYnMvZm9udC1hd2Vzb21lLzYuNC4wL2Nzcy9hbGwubWluLmNzcyI+";
-            const _0x2b = decodeURIComponent(atob(_0x1a).split('').map(function(c) {
-                return '%' + ('00' + c.charCodeAt(0).toString(16)).slice(-2);
-            }).join(''));
-            document.write(_0x2b);
-        })();
-    </script>
+    <title>Câu Lạc Bộ STEM Hóa Học - Mùa Giáng Sinh Kỳ Diệu 🎄🧪</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         body {
             font-family: 'Quicksand', 'Nunito', sans-serif;
@@ -22,9 +17,7 @@
             flex-direction: column;
             min-height: 100vh;
         }
-        main {
-            flex: 1;
-        }
+        main { flex: 1; }
         .glass-card {
             background: rgba(255, 255, 255, 0.08);
             backdrop-filter: blur(12px);
@@ -73,19 +66,13 @@
             pointer-events: none;
             z-index: 40;
         }
-        .img-zoom {
-            transition: transform 0.5s ease;
-        }
-        .group:hover .img-zoom {
-            transform: scale(1.08);
-        }
+        .img-zoom { transition: transform 0.5s ease; }
+        .group:hover .img-zoom { transform: scale(1.08); }
         @keyframes fadeSlide {
             from { opacity: 0; transform: translateY(14px); }
             to { opacity: 1; transform: translateY(0); }
         }
-        .page-view {
-            animation: fadeSlide 0.35s ease-out;
-        }
+        .page-view { animation: fadeSlide 0.35s ease-out; }
         .nav-active {
             background: rgba(255, 255, 255, 0.16);
             box-shadow: inset 0 -2px 0 #facc15;
@@ -150,7 +137,6 @@
     </header>
 
     <main class="relative z-20">
-        <!-- TRANG 1: TRANG CHỦ -->
         <section id="page-trang-chu" class="page-view max-w-6xl mx-auto px-4 pt-10 pb-14 sm:pt-16 sm:pb-20">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div class="lg:col-span-7 text-center lg:text-left space-y-5">
@@ -206,7 +192,6 @@
             </div>
         </section>
 
-        <!-- TRANG 2: GIỚI THIỆU -->
         <section id="page-gioi-thieu" class="page-view hidden max-w-6xl mx-auto px-4 py-10">
             <div class="glass-card rounded-3xl p-6 sm:p-10">
                 <div class="text-center max-w-2xl mx-auto mb-8">
@@ -262,7 +247,6 @@
             </div>
         </section>
 
-        <!-- TRANG 3: THÍ NGHIỆM NOEL -->
         <section id="page-thi-nghiem" class="page-view hidden max-w-6xl mx-auto px-4 py-10">
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold">
@@ -367,7 +351,6 @@
             </div>
         </section>
 
-        <!-- TRANG 4: PHÒNG LAB ẢO -->
         <section id="page-phong-lab" class="page-view hidden max-w-5xl mx-auto px-4 py-10">
             <div class="glass-card-festive rounded-3xl p-6 sm:p-10">
                 <div class="text-center mb-8">
@@ -457,7 +440,6 @@
             </div>
         </section>
 
-        <!-- TRANG 5: THÀNH VIÊN CLB -->
         <section id="page-thanh-vien" class="page-view hidden max-w-6xl mx-auto px-4 py-10">
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <span class="px-3 py-1 rounded-full bg-sky-500/20 text-sky-300 text-xs font-bold uppercase tracking-wider">
@@ -472,11 +454,10 @@
             </div>
 
             <div id="membersGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center">
-                <!-- Thành viên 1: HIỂN THỊ -->
                 <div class="glass-card rounded-3xl p-6 text-center hover:border-amber-300/50 transition group w-full max-w-sm">
                     <div class="relative w-28 h-28 mx-auto mb-4">
                         <div class="w-full h-full rounded-full overflow-hidden border-4 border-amber-400 shadow-lg">
-                            <img src="Lanh.jpg" 
+                            <img src="Lanh.JPG" 
                               alt="Huỳnh Lan Anh" class="w-full h-full object-cover img-zoom">
                         </div>
                         <span class="absolute -bottom-1 -right-1 w-8 h-8 rounded-full bg-red-600 border-2 border-white flex items-center justify-center text-sm shadow">👑</span>
@@ -490,7 +471,6 @@
                     </p>
                 </div>
 
-                <!-- Thành viên 2: ĐÃ ẨN (Sau này dùng thì xóa chữ "hidden" ở dòng dưới) -->
                 <div class="hidden glass-card rounded-3xl p-6 text-center hover:border-amber-300/50 transition group w-full max-w-sm">
                     <div class="relative w-28 h-28 mx-auto mb-4">
                         <div class="w-full h-full rounded-full overflow-hidden border-4 border-emerald-400 shadow-lg">
@@ -508,7 +488,6 @@
                     </p>
                 </div>
 
-                <!-- Thành viên 3: ĐÃ ẨN -->
                 <div class="hidden glass-card rounded-3xl p-6 text-center hover:border-amber-300/50 transition group w-full max-w-sm">
                     <div class="relative w-28 h-28 mx-auto mb-4">
                         <div class="w-full h-full rounded-full overflow-hidden border-4 border-rose-400 shadow-lg">
@@ -526,7 +505,6 @@
                     </p>
                 </div>
 
-                <!-- Thành viên 4: ĐÃ ẨN -->
                 <div class="hidden glass-card rounded-3xl p-6 text-center hover:border-amber-300/50 transition group w-full max-w-sm">
                     <div class="relative w-28 h-28 mx-auto mb-4">
                         <div class="w-full h-full rounded-full overflow-hidden border-4 border-sky-400 shadow-lg">
@@ -544,7 +522,6 @@
                     </p>
                 </div>
 
-                <!-- Thành viên 5: ĐÃ ẨN -->
                 <div class="hidden glass-card rounded-3xl p-6 text-center hover:border-amber-300/50 transition group w-full max-w-sm">
                     <div class="relative w-28 h-28 mx-auto mb-4">
                         <div class="w-full h-full rounded-full overflow-hidden border-4 border-purple-400 shadow-lg">
@@ -562,7 +539,6 @@
                     </p>
                 </div>
 
-                <!-- Thành viên 6: ĐÃ ẨN -->
                 <div class="hidden glass-card rounded-3xl p-6 text-center hover:border-amber-300/50 transition group w-full max-w-sm">
                     <div class="relative w-28 h-28 mx-auto mb-4">
                         <div class="w-full h-full rounded-full overflow-hidden border-4 border-amber-300 shadow-lg">
@@ -582,7 +558,6 @@
             </div>
         </section>
 
-        <!-- TRANG 6: ĐĂNG KÝ THAM GIA CLB -->
         <section id="page-dang-ky" class="page-view hidden max-w-4xl mx-auto px-4 py-10">
             <div class="glass-card rounded-3xl p-6 sm:p-10">
                 <div class="text-center mb-6">
@@ -945,6 +920,42 @@
             setTimeout(() => playMusicBoxTone(783.99, 0.35), 240);
 
             document.getElementById('clubForm').reset();
+        }
+
+        function playMusicBoxTone(freq, durationSec) {
+            if (!audioCtx || freq === 0) return;
+
+            const now = audioCtx.currentTime;
+            const osc1 = audioCtx.createOscillator();
+            const osc2 = audioCtx.createOscillator();
+            const gainNode = audioCtx.createGain();
+            const masterGain = audioCtx.createGain();
+
+            osc1.type = 'sine';
+            osc1.frequency.setValueAtTime(freq, now);
+
+            osc2.type = 'triangle';
+            osc2.frequency.setValueAtTime(freq * 2, now);
+
+            const subGain = audioCtx.createGain();
+            subGain.gain.setValueAtTime(0.35, now);
+
+            masterGain.gain.setValueAtTime(1.0, now);
+
+            gainNode.gain.setValueAtTime(0.001, now);
+            gainNode.gain.exponentialRampToValueAtTime(0.85, now + 0.02);
+            gainNode.gain.exponentialRampToValueAtTime(0.0008, now + durationSec + 0.35);
+
+            osc1.connect(gainNode);
+            osc2.connect(subGain);
+            subGain.connect(gainNode);
+            gainNode.connect(masterGain);
+            masterGain.connect(audioCtx.destination);
+
+            osc1.start(now);
+            osc2.start(now);
+            osc1.stop(now + durationSec + 0.4);
+            osc2.stop(now + durationSec + 0.4);
         }
     </script>
 </body>
